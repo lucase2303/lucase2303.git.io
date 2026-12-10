@@ -1,6 +1,6 @@
-#feature2 Identify the top CPU-consuming
-
 #!/bin/bash
+
+#feature2 Identify the top CPU-consuming
 
 # Feature 2 by Emina
 # Show top 5 CPU processes

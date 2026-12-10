@@ -1,9 +1,8 @@
-#feature1 Monitor system resources 
-
 #!/bin/bash
 
 # Feature 1 by Emina
 # Monitor CPU and RAM usage
+
 
 monitor_resources() {
     echo "=== CPU and RAM Usage ==="
